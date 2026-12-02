@@ -1,0 +1,13 @@
+protocol,packets,percent_of_89873_frames,scope
+IPv6,51714,57.54,Unfiltered hierarchy; categories overlap
+IPv4,36622,40.75,Unfiltered hierarchy; categories overlap
+TCP,69882,77.76,Unfiltered hierarchy; categories overlap
+UDP,16762,18.65,Unfiltered hierarchy; categories overlap
+QUIC,11453,12.74,Unfiltered hierarchy; categories overlap
+TLS under TCP,7088,7.89,Unfiltered hierarchy; categories overlap
+HTTP under TCP,4770,5.31,Unfiltered hierarchy; categories overlap
+DNS,1647,1.83,Unfiltered hierarchy; categories overlap
+mDNS,1489,1.66,Unfiltered hierarchy; categories overlap
+ICMP,290,0.32,Unfiltered hierarchy; categories overlap
+ICMPv6,1164,1.3,Unfiltered hierarchy; categories overlap
+ARP,1091,1.21,Unfiltered hierarchy; categories overlap
